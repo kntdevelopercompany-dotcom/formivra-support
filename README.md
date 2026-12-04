@@ -17,3 +17,5 @@ First beta: local photo preparation, GLB and Brush SH3 Gaussian PLY import, view
 Destek / Contact: kntdevelopercompany@gmail.com
 
 Bu depo uygulama kaynak kodunu, özel fotoğrafları veya imzalama anahtarlarını içermez. No application source, private photos or signing material is published here.
+
+[Gerçek örnek modeller / Real sample models](SAMPLES.md)
