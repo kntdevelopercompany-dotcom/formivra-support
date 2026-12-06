@@ -1,33 +1,32 @@
-# Formivra 3D 1.0.0 — Privacy
+# Formivra 3D Privacy Policy — 1.1.0
+Last updated: 6 December 2026. Developer: KNTDEVELOPER.
+Package: com.formivra.app. Contact: kntdevelopercompany@gmail.com.
 
-## About this beta
+## Photos and model files
+Selected photos/models are copied into private app storage. Single-photo AI depth/relief generation, quality checks and viewing run on your device. Your photos and models are not automatically uploaded to a developer server or for model training; there is no developer account or hosted model store. For 360° photogrammetry, you transfer the ZIP to your own PC and manage PC copies separately. Retained camera metadata may be present in ZIPs; removal of all personal metadata is not guaranteed.
 
-Formivra 3D 1.0.0 prepares photo ZIP packages on Android. The free Windows companion reconstructs on your own compatible PC; inspect and export the GLB on the phone. Brush SH3 Gaussian PLY uses a separate viewer. On-phone photogrammetry, cloud processing, AR, AI generation, ads and purchases are unavailable. A Gaussian appearance is not a surface mesh or measurement. Scale is uncalibrated.
+## Google AdMob — rewarded ads, AD_ID and UMP
+Standard generation/viewing and the PC ZIP workflow are free. An optional rewarded ad unlocks one Standard GLB export. Google Play sells and manages Pro subscriptions; Formivra does not receive payment card details. Google Mobile Ads/UMP and Play Billing use network connectivity; 3D computation stays local.
 
-## Privacy policy
+Google's advertising SDK may process and share IP-derived approximate location, advertising/device/account identifiers, app interactions and diagnostics for advertising, analytics and fraud prevention. Google Play processes purchase/subscription information under its terms. Photo/model content is not attached to ad requests. A non-personalized ad request does not mean the SDK processes no data. UMP offers required regional privacy choices; manage them in Settings > Ad privacy choices. If ads are unavailable, free generation and viewing remain accessible.
 
-Last updated: 5 December 2026. Developer: KNTDEVELOPER. Contact: kntdevelopercompany@gmail.com. This policy applies to the 1.0.0 closed test of com.formivra.app.
+Pro status is kept in a short-lived Android Keystore-encrypted local record, with at most six hours of offline tolerance after verification. A model-scoped, single-use export reward is retained for at most 10 minutes. Card details and purchase receipts are not written to logs.
 
-## Photos and models
+## Google Play Billing — Formivra Pro
+Monthly and yearly Formivra Pro subscriptions use Google Play Billing. The app checks product identifiers, purchase/subscription state and Google-signed purchase data on the device to verify Pro access and acknowledge eligible purchases. Receipts and purchase tokens are not sent to the developer or an external verification server. There is no developer-operated billing backend; the developer never receives or stores card numbers, CVVs or bank details on a server. Google processes payment details under its own terms. Purchase restoration and subscription management use Google Play.
 
-Photos and models you select are copied into private app storage on your device. Basic image-quality checks and viewing run locally. There is no automatic server upload, account system, analytics or advertising SDK. Your files are not sent for model training. Whitelisted camera metadata is retained in photo masters; absence of all personal metadata in every exported file is not guaranteed. You transfer the ZIP to your own PC; the companion keeps local photos, models and logs, which you delete separately on the PC.
+UMP consent information is refreshed when the app launches; this technical request may send connection/device information to Google. Required privacy messages are presented before ad requests. Android settings manage the Advertising ID (AAID/GAID); disabling it does not stop all other technical SDK processing. Google may process ad performance, video interactions, app/SDK errors and diagnostics under its retention rules.
 
-## Permissions and export
+## Permissions, export and deletion
+System photo/document pickers access only files you select. The camera action opens the system camera app. Export writes a copy to your chosen Android file-save destination. INTERNET, network state, advertising ID and Play Billing permissions support these services; SDKs may contribute additional manifest declarations.
 
-Android photo and document pickers open only files you select. The camera action opens your system camera app; capture is optional. Export writes a copy to the location you choose in Android’s document-creation screen. External document providers and camera apps have their own terms.
+Delete drafts/models with app controls. Clearing app data or uninstalling removes private app copies and local entitlement records. Gallery originals, exports and PC copies must be deleted separately. Cancel subscriptions in Google Play > Payments & subscriptions; uninstalling does not cancel a subscription. Google-held records follow Google's retention policies.
 
-## Deletion and retention
+## Support, security and audience
+Support email addresses, messages and voluntary attachments are used to answer your request. Avoid unnecessary personal/private files. Request deletion of support correspondence at the same address, subject to legally required retention. This app targets 3D-content users aged 18 and above, not children.
 
-Remove photo drafts or models with the app’s delete controls. Clearing app data in Android settings or uninstalling removes private app copies. Gallery originals, exported ZIP/models and PC companion copies remain; delete them separately using their respective file managers. There is no account or developer-hosted model store requiring account deletion.
+File limits and encryption reduce risks without guaranteeing absolute security. Public support/privacy documents are hosted by GitHub, which may process technical connection information under its policy.
+Google: https://policies.google.com/privacy
+GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
-## Support and rights requests
-
-If you email support, your address, message and voluntary attachments are processed to answer your request. Avoid sending unnecessary personal information or private models. Request deletion of support correspondence at the same address, subject to mandatory legal retention. Your email provider’s privacy terms also apply.
-
-## Security and audience
-
-File-size and format checks reduce risks but do not guarantee absolute security. This beta is intended for professional and personal 3D-content users aged 18 and above, not children. Independent Android or device-vendor diagnostics are separate from app analytics.
-
-## Website
-
-Privacy and support documents are publicly accessible on GitHub. They use no forms, ads or analytics tags. GitHub may process IP addresses and technical request data under its privacy statement. Open the privacy document below or copy its address.
+Google advertising/privacy: https://policies.google.com/technologies/ads
